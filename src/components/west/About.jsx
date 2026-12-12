@@ -29,9 +29,26 @@ export default function About() {
             className="relative"
           >
             <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] shadow-2xl">
-              <Image src={MEDIA.consultorio} alt="Consultório da West Odonto" className="w-full h-full object-cover" fittingType="fill" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/60 to-transparent" />
+              <Image
+                src={MEDIA.drSilvio}
+                alt="Dr. Silvio Malek — Cirurgião-Dentista na West Odonto"
+                className="w-full h-full object-cover object-top"
+                fittingType="fill"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent" />
             </div>
+
+            {/* floating doctor badge */}
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="absolute -bottom-4 -right-4 sm:right-6 glass-dark rounded-2xl px-5 py-3.5 border border-[#64FFDA]/30 shadow-2xl"
+            >
+              <div className="font-heading font-bold text-white text-base leading-tight">Dr. Silvio Malek</div>
+              <div className="text-[#64FFDA] text-xs font-medium mt-0.5">Cirurgião-Dentista • West Odonto</div>
+            </motion.div>
 
             {/* floating review chip */}
             <motion.div

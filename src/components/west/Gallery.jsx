@@ -8,6 +8,15 @@ import { SectionHeading } from "./Services";
 // Organized gallery: uniform cards, grouped by theme
 const GROUPS = [
   {
+    label: "Atendimento & Procedimentos",
+    items: [
+      { type: "image", src: MEDIA.proteseProtocolo, label: "Prótese protocolo sobre implantes" },
+      { type: "image", src: MEDIA.facetasResina, label: "Facetas em resina" },
+      { type: "image", src: MEDIA.implantesDentarios, label: "Implantes dentários" },
+      { type: "image", src: MEDIA.atendimentoHumanizado, label: "Atendimento humanizado & planejamento" },
+    ],
+  },
+  {
     label: "Estrutura & Ambiente",
     items: [
       { type: "image", src: MEDIA.reception, label: "Recepção principal" },
@@ -31,7 +40,7 @@ export default function Gallery() {
           dark
           eyebrow="Galeria"
           title="O sorriso em movimento"
-          subtitle="Um olhar por dentro da West Odonto — conheça nossa recepção, sala de espera e consultórios. Toque em qualquer foto para ampliar."
+          subtitle="Um olhar por dentro da West Odonto — dos procedimentos estéticos e reabilitadores à nossa estrutura completa. Toque em qualquer foto para ampliar."
         />
 
         <div className="mt-14 space-y-14">

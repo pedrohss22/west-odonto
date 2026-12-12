@@ -21,9 +21,14 @@ export const WEST = {
 
 export const MEDIA = {
   logo: "https://media.base44.com/images/public/6aa6dd93f8a03130c7c8af1b/730763dac_Logoclinica.jpeg",
+  drSilvio: "/images/equipe/dr-silvio-malek.jpg",
   reception: "/images/ambiente/recepcao-principal.jpeg",
   salaEspera: "/images/ambiente/sala-de-espera.jpeg",
   consultorio1: "/images/ambiente/consultorio-01.jpeg",
   consultorio2: "/images/ambiente/consultorio-02.jpeg",
   consultorio: "/images/ambiente/consultorio-atendimento.jpeg",
+  proteseProtocolo: "/images/procedimentos/protese-protocolo.jpg",
+  facetasResina: "/images/procedimentos/facetas-resina.jpg",
+  implantesDentarios: "/images/procedimentos/implantes-dentarios.jpg",
+  atendimentoHumanizado: "/images/procedimentos/atendimento-humanizado.jpg",
 };
