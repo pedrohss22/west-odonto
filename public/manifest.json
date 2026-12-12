@@ -1,0 +1,16 @@
+{
+  "name": "West Odonto",
+  "short_name": "West Odonto",
+  "description": "Clínica odontológica 24h especializada em atendimento humanizado em Campo Grande, Rio de Janeiro.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A192F",
+  "theme_color": "#0A192F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

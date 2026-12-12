@@ -35,7 +35,7 @@ export default function Hero() {
       <div className="absolute bottom-20 right-1/4 w-96 h-96 bg-[#64FFDA]/5 rounded-full blur-3xl animate-float-slow" style={{ animationDelay: "2s" }} />
 
       <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 w-full pt-24 sm:pt-32 lg:pt-36 pb-16 sm:pb-20">
-        <div className="max-w-3xl">
+        <div className="max-w-5xl">
           {/* 24h pulse badge */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -56,7 +56,8 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.7 }}
-            className="font-heading font-extrabold text-white text-balance leading-[1.1] sm:leading-[1.02] lg:leading-[0.95] text-3xl xs:text-4xl sm:text-6xl lg:text-7xl xl:text-8xl break-words"
+            className="font-heading font-extrabold text-white leading-[1.08] sm:leading-[1.04]"
+            style={{ fontSize: "clamp(1.55rem, 5.6vw, 4.25rem)" }}
           >
             A arquitetura do
             <span className="block shimmer-text mt-1.5 sm:mt-2">seu sorriso</span>
