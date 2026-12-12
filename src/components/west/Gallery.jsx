@@ -1,22 +1,12 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Play, X, Camera, Video } from "lucide-react";
+import { X, Camera } from "lucide-react";
 import { MEDIA } from "./data";
 import { Image } from "@/components/ui/image";
 import { SectionHeading } from "./Services";
 
 // Organized gallery: uniform cards, grouped by theme
 const GROUPS = [
-  {
-    label: "Atendimento & Procedimentos",
-    items: [
-      { type: "image", src: MEDIA.procedimento1, label: "Procedimento clínico" },
-      { type: "video", src: MEDIA.video1, label: "Atendimento em ação" },
-      { type: "image", src: MEDIA.procedimento2, label: "Precisão & cuidado" },
-      { type: "image", src: MEDIA.procedimento3, label: "Atendimento humanizado" },
-      { type: "video", src: MEDIA.video2, label: "Tecnologia a serviço do sorriso" },
-    ],
-  },
   {
     label: "Estrutura & Ambiente",
     items: [
@@ -41,7 +31,7 @@ export default function Gallery() {
           dark
           eyebrow="Galeria"
           title="O sorriso em movimento"
-          subtitle="Um olhar por dentro da West Odonto — da recepção ao centro do procedimento. Toque em qualquer item para ampliar."
+          subtitle="Um olhar por dentro da West Odonto — conheça nossa recepção, sala de espera e consultórios. Toque em qualquer foto para ampliar."
         />
 
         <div className="mt-14 space-y-14">
@@ -64,24 +54,12 @@ export default function Gallery() {
                     onClick={() => setLightbox(item)}
                     className="group relative rounded-2xl overflow-hidden border border-white/10 hover:border-[#64FFDA]/50 transition-all aspect-[4/3]"
                   >
-                    {item.type === "video" ? (
-                      <>
-                        <video src={item.src} className="w-full h-full object-cover" muted loop autoPlay playsInline />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent" />
-                        <div className="absolute top-3 right-3 w-9 h-9 rounded-full bg-[#64FFDA] flex items-center justify-center shadow-lg">
-                          <Play className="w-4 h-4 text-[#0A192F] fill-[#0A192F]" />
-                        </div>
-                      </>
-                    ) : (
-                      <>
-                        <Image src={item.src} alt={item.label} className="w-full h-full object-cover" fittingType="fill" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent opacity-50 group-hover:opacity-90 transition-opacity" />
-                      </>
-                    )}
+                    <Image src={item.src} alt={item.label} className="w-full h-full object-cover" fittingType="fill" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent opacity-50 group-hover:opacity-90 transition-opacity" />
                     <div className="absolute bottom-0 inset-x-0 p-3 text-left">
                       <div className="flex items-center gap-1.5 text-[#64FFDA] text-[9px] tracking-[0.2em] uppercase font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
-                        {item.type === "video" ? <Video className="w-3 h-3" /> : <Camera className="w-3 h-3" />}
-                        {item.type === "video" ? "Vídeo" : "Foto"}
+                        <Camera className="w-3 h-3" />
+                        Foto
                       </div>
                       <div className="text-white text-sm font-medium translate-y-1 group-hover:translate-y-0 transition-transform">
                         {item.label}
@@ -115,11 +93,7 @@ export default function Gallery() {
               className="relative max-w-4xl w-full max-h-[85vh] rounded-2xl overflow-hidden"
               onClick={(e) => e.stopPropagation()}
             >
-              {lightbox.type === "video" ? (
-                <video src={lightbox.src} className="w-full h-full object-contain max-h-[85vh]" controls autoPlay playsInline />
-              ) : (
-                <Image src={lightbox.src} alt={lightbox.label} className="w-full h-full object-contain max-h-[85vh]" />
-              )}
+              <Image src={lightbox.src} alt={lightbox.label} className="w-full h-full object-contain max-h-[85vh]" />
               <div className="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-black/80 to-transparent">
                 <p className="text-white font-medium">{lightbox.label}</p>
               </div>

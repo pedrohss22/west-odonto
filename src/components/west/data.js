@@ -26,9 +26,4 @@ export const MEDIA = {
   consultorio1: "/images/ambiente/consultorio-01.jpeg",
   consultorio2: "/images/ambiente/consultorio-02.jpeg",
   consultorio: "/images/ambiente/consultorio-atendimento.jpeg",
-  procedimento1: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/f64092636_WhatsAppImage2026-09-13at141246.jpeg",
-  procedimento2: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/e8df95904_WhatsAppImage2026-09-13at1412452.jpeg",
-  procedimento3: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/19f0d1769_WhatsAppImage2026-09-13at1412451.jpeg",
-  video1: "https://media.base44.com/videos/public/user_69124322a2f90b03b57d441d/7cc8fe4e5_WhatsAppVideo2026-09-13at141247.mp4",
-  video2: "https://media.base44.com/videos/public/user_69124322a2f90b03b57d441d/d62a99e58_WhatsAppVideo2026-09-13at141246.mp4",
 };
