@@ -2,8 +2,11 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="canonical" href="https://westodonto.navitrinetech.com.br/" />
@@ -28,34 +31,54 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Dentist",
-      "name": "West Odonto",
-      "url": "https://westodonto.navitrinetech.com.br/",
-      "image": "https://westodonto.navitrinetech.com.br/images/ambiente/recepcao-principal.jpeg",
-      "telephone": "+552132807080",
-      "sameAs": ["https://www.instagram.com/west.odonto/"],
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Estrada do Mendanha, 600",
-        "addressLocality": "Campo Grande",
-        "addressRegion": "RJ",
-        "addressCountry": "BR"
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "00:00",
-        "closes": "23:59"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://westodonto.navitrinetech.com.br/#website",
+          "url": "https://westodonto.navitrinetech.com.br/",
+          "name": "West Odonto",
+          "alternateName": ["WestOdonto", "West Odonto 24h"],
+          "inLanguage": "pt-BR"
+        },
+        {
+          "@type": "Dentist",
+          "@id": "https://westodonto.navitrinetech.com.br/#dentist",
+          "name": "West Odonto",
+          "url": "https://westodonto.navitrinetech.com.br/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://westodonto.navitrinetech.com.br/images/logo-west-odonto.png",
+            "width": 512,
+            "height": 512
+          },
+          "image": "https://westodonto.navitrinetech.com.br/images/ambiente/recepcao-principal.jpeg",
+          "telephone": "+552132807080",
+          "sameAs": ["https://www.instagram.com/west.odonto/"],
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Estrada do Mendanha, 600",
+            "addressLocality": "Campo Grande",
+            "addressRegion": "RJ",
+            "postalCode": "23087-285",
+            "addressCountry": "BR"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        }
+      ]
     }
     </script>
   </head>

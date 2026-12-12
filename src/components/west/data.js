@@ -20,7 +20,7 @@ export const WEST = {
 };
 
 export const MEDIA = {
-  logo: "https://media.base44.com/images/public/6aa6dd93f8a03130c7c8af1b/730763dac_Logoclinica.jpeg",
+  logo: "/images/logo-west-odonto.png",
   drSilvio: "/images/equipe/dr-silvio-malek.jpg",
   reception: "/images/ambiente/recepcao-principal.jpeg",
   salaEspera: "/images/ambiente/sala-de-espera.jpeg",
