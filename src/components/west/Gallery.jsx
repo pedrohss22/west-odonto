@@ -21,10 +21,10 @@ const GROUPS = [
     label: "Estrutura & Ambiente",
     items: [
       { type: "image", src: MEDIA.reception, label: "Recepção principal" },
+      { type: "image", src: MEDIA.salaEspera, label: "Recepção & sala de espera" },
+      { type: "image", src: MEDIA.consultorio1, label: "Consultório odontológico" },
+      { type: "image", src: MEDIA.consultorio2, label: "Sala de atendimento & raio-X" },
       { type: "image", src: MEDIA.consultorio, label: "Consultório Dr. Silvio Malek" },
-      { type: "image", src: MEDIA.admin, label: "Recepção & administração" },
-      { type: "image", src: MEDIA.entrada, label: "Entrada da clínica" },
-      { type: "image", src: MEDIA.equipe, label: "Dr. Silvio Malek & equipe" },
     ],
   },
 ];
@@ -74,7 +74,7 @@ export default function Gallery() {
                       </>
                     ) : (
                       <>
-                        <Image src={item.src} alt={item.label} className="w-full h-full" fittingType="fill" />
+                        <Image src={item.src} alt={item.label} className="w-full h-full object-cover" fittingType="fill" />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent opacity-50 group-hover:opacity-90 transition-opacity" />
                       </>
                     )}

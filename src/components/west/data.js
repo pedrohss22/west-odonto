@@ -21,11 +21,11 @@ export const WEST = {
 
 export const MEDIA = {
   logo: "https://media.base44.com/images/public/6aa6dd93f8a03130c7c8af1b/730763dac_Logoclinica.jpeg",
-  reception: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/67737f2b2_WhatsAppImage2026-09-13at1412482.jpeg",
-  consultorio: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/09c398329_WhatsAppImage2026-09-13at1412481.jpeg",
-  admin: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/a0731b0b2_WhatsAppImage2026-09-13at141248.jpeg",
-  entrada: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/75d0579c6_WhatsAppImage2026-09-13at141247.jpeg",
-  equipe: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/9b8da1fe4_WhatsAppImage2026-09-13at1412461.jpeg",
+  reception: "/images/ambiente/recepcao-principal.jpeg",
+  salaEspera: "/images/ambiente/sala-de-espera.jpeg",
+  consultorio1: "/images/ambiente/consultorio-01.jpeg",
+  consultorio2: "/images/ambiente/consultorio-02.jpeg",
+  consultorio: "/images/ambiente/consultorio-atendimento.jpeg",
   procedimento1: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/f64092636_WhatsAppImage2026-09-13at141246.jpeg",
   procedimento2: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/e8df95904_WhatsAppImage2026-09-13at1412452.jpeg",
   procedimento3: "https://media.base44.com/images/public/user_69124322a2f90b03b57d441d/19f0d1769_WhatsAppImage2026-09-13at1412451.jpeg",
