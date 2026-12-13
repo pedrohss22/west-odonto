@@ -21,7 +21,7 @@ export const WEST = {
 
 export const MEDIA = {
   logo: "/images/logo-west-odonto.png",
-  drSilvio: "/images/equipe/dr-silvio-malek.jpg",
+  drSilvio: "/images/equipe/dr-silvio-malek-jaleco-preto.jpg",
   reception: "/images/ambiente/recepcao-principal.jpeg",
   salaEspera: "/images/ambiente/sala-de-espera.jpeg",
   consultorio1: "/images/ambiente/consultorio-01.jpeg",

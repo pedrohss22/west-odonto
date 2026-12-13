@@ -28,14 +28,14 @@ export default function About() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] shadow-2xl">
+            <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] shadow-2xl border border-white/10 ring-1 ring-[#64FFDA]/15 bg-[#0A192F]">
               <Image
                 src={MEDIA.drSilvio}
                 alt="Dr. Silvio Malek — Cirurgião-Dentista na West Odonto"
                 className="w-full h-full object-cover object-top"
                 fittingType="fill"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/80 via-[#0A192F]/15 to-transparent" />
             </div>
 
             {/* floating doctor badge */}
